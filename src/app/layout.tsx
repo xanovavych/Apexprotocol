@@ -17,11 +17,18 @@ const body = Space_Grotesk({
 });
 
 export const metadata: Metadata = {
-  title: "Crypto Racing",
-  description: "Neon volatility racing powered by live crypto prices.",
+  title: "Apex Protocol",
+  description: "Web3 games by live crypto prices.",
+  icons: {
+    icon: "/favicon.ico",
+  },
 };
 
-export default function RootLayout({ children }: { children: React.ReactNode }) {
+export default function RootLayout({
+  children,
+}: {
+  children: React.ReactNode;
+}) {
   return (
     <html lang="en">
       <body className={`${display.variable} ${body.variable} antialiased`}>

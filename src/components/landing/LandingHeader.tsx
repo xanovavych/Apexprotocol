@@ -13,7 +13,7 @@ export const LandingHeader = () => {
         <div className="flex items-center gap-2">
           <Zap className="h-8 w-8 text-[#00f0ff]" />
           <span className="font-display text-xl font-bold tracking-wider">
-            APEX
+            APEX PROTOCOL
           </span>
         </div>
 
