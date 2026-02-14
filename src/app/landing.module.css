@@ -1,0 +1,31 @@
+.gradientText {
+  background: linear-gradient(90deg, #00f0ff, #bd00ff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.tickerTrack {
+  display: flex;
+  gap: 3rem;
+  width: max-content;
+  animation: ticker-scroll 26s linear infinite;
+}
+
+@keyframes ticker-scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.tiltCard {
+  transform-style: preserve-3d;
+  transition: transform 0.2s ease;
+}
+
+.tiltCard:hover {
+  transform: perspective(1000px) rotateX(2deg) rotateY(-2deg) scale3d(1.01, 1.01, 1.01);
+}
